@@ -1,6 +1,4 @@
 import { BeiAnGongAn } from '@/components/BeiAnGongAn'
-import CopyRightDate from '@/components/CopyRightDate'
-import PoweredBy from '@/components/PoweredBy'
 import { siteConfig } from '@/lib/config'
 import SocialButton from './SocialButton'
 /**
@@ -36,15 +34,7 @@ const Footer = () => {
         }`}
       >
         <div id='footer-bottom-left' className='text-center lg:text-start'>
-          <PoweredBy />
           <div className='flex gap-x-1'>
-            <CopyRightDate />
-            <a
-              href={'/about'}
-              className='underline font-semibold dark:text-gray-300 '
-            >
-              {siteConfig('AUTHOR')}
-            </a>
             {BIO && <span className='mx-1'> | {BIO}</span>}
           </div>
         </div>
